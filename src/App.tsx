@@ -33,7 +33,7 @@ function App() {
             </a>
           </div>
 
-          <p className='font-sans text-2xl text-deep-blue reveal reveal-up'>last updated October 1, 2026</p>
+          <p className='font-sans text-2xl text-deep-blue reveal reveal-up'>last updated November 30, 2026</p>
         </section>
 
         {/* Experience Section */}
@@ -106,6 +106,25 @@ function App() {
         {/* Projects Section */}
         <section id="projects" className='flex flex-col gap-[64px] mt-[64px]'>
           <h2 className='font-sans text-[64px] text-bright-blue font-semibold reveal reveal-left -mb-[32px]'>recent projects</h2>
+
+          <div className='flex flex-col gap-[36px] reveal reveal-left border-2 border-bright-blue rounded-lg p-3'>
+            <div className='flex flex-row justify-between items-center sm:gap-4'>
+              <h3 className='font-sans text-4xl text-deep-blue font-semibold'>skia-rust</h3>
+              <a href="https://github.com/colinlevine/skia-rust" className='hidden sm:block px-4 py-2 font-serif text-xl rounded-lg bg-bright-blue text-white whitespace-nowrap flex-shrink-0'>Learn More</a>
+            </div>
+            <h4 className='font-serif text-4xl text-deep-blue'>
+              Fall 2026
+              <br />
+              <span className='font-serif-italic text-[0.833em]'>Rust</span>
+            </h4>
+            <ul className='font-sans text-2xl text-deep-blue list-disc list-outside pl-8 space-y-[12px]'>
+                <li>An experimental Rust rewrite of <span className='font-semibold'>Chromium's 2D graphics engine (Skia)</span>.</li>
+                <li>Orchestrated <span className='font-semibold'>52 Gemini 4 Neon agents</span> in Antigravity using dependency graphs and chunking tasks into independent modules to prevent conflicts.</li>
+                <li><span className='font-semibold'>Compiles ~14% faster</span> than original C++ and is 36% complete.</li>
+            </ul>
+            {/* Shown only on mobile */}
+            <a href="https://github.com/colinlevine/skia-rust" className='sm:hidden px-4 py-2 font-serif text-xl rounded-lg bg-bright-blue text-white self-start'>Learn More</a>
+          </div>
 
           <div className='flex flex-col gap-[36px] reveal reveal-left border-2 border-bright-blue rounded-lg p-3'>
             <h3 className='font-sans text-4xl text-deep-blue font-semibold'>RL Drones</h3>
