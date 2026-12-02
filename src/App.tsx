@@ -11,11 +11,11 @@ function App() {
     <>
       <Arrow />
 
-      <main className='flex flex-col gap-[64px] px-4 md:px-[32px] lg:px-[64px] pb-[160px]'>
+      <main className='flex flex-col gap-[64px] px-4 md:px-[32px] lg:px-[64px]'>
         {/* Header */}
         <section id="hero" className='h-dvh flex flex-col justify-start pt-[25vh] gap-[24px]'>
           <Name />
-          <p className='text-5xl font-serif mt-4 text-bright-blue reveal reveal-up'>software engineer // computer science & economics student</p>
+          <p className='text-5xl font-serif mt-4 text-deep-blue reveal reveal-up'>software engineer // computer science & economics student</p>
 
           <div className='flex gap-6 mt-8 reveal reveal-up'>
             {/* LinkedIn */}
@@ -34,7 +34,6 @@ function App() {
             </a>
           </div>
 
-          <p className='font-sans text-2xl text-deep-blue reveal reveal-up'>last updated December 1, 2026</p>
         </section>
 
         {/* Experience Section */}
@@ -127,6 +126,11 @@ function App() {
           </Card>
 
         </section>
+
+        {/* Footer: the padding lines the text up with the middle of the scroll arrow when you reach the bottom */}
+        <footer className='sm:mt-[96px] pb-[41px] sm:pb-[56px] overflow-clip'>
+          <p className='font-sans text-2xl text-deep-blue reveal reveal-up'>last updated December 1, 2026</p>
+        </footer>
       </main>
     </>
   )
