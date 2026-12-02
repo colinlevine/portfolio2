@@ -56,10 +56,10 @@ function App() {
             title="Microsoft AI - Software Engineer Intern"
             subheadings={['Edge Fundamentals Performance | Summer 2025 | Redmond, WA']}
           >
-            <li>Enhanced an internal <span className='font-semibold'>AI-powered commit analysis tool</span> that leverages <span className='font-semibold'>vector databases and GPT-4o</span> to interpret Git commits and assess their impact on browser performance.</li>
+            <li>Enhanced the AI tool used to <span className='font-semibold'>triage every browser performance bug</span>, using vector databases and <span className='font-semibold'>GPT-4o</span> to determine which Git commits were most likely to have introduced a regression.</li>
             <li>Expanded the tool (originally designed for Edge) into a <span className='font-semibold'>flexible, multi-purpose commit analysis system</span> that can be used across any internal repo.</li>
             <li><span className='font-semibold'>Redesigned UI in Figma</span> for greater usability and implemented frontend using <span className='font-semibold'>React and TypeScript</span>, while improving backend logic in <span className='font-semibold'>Python</span>.</li>
-            <li>The tool was integrated into <span className='font-semibold'>Microsoft’s MCP server ecosystem</span> using my implementation as a blueprint.</li>
+            <li>My implementation was the blueprint for integrating this tool into <span className='font-semibold'>Microsoft’s MCP server ecosystem</span>.</li>
           </Card>
 
           <Card
