@@ -33,7 +33,7 @@ function App() {
             </a>
           </div>
 
-          <p className='font-sans text-2xl text-deep-blue reveal reveal-up'>last updated November 30, 2026</p>
+          <p className='font-sans text-2xl text-deep-blue reveal reveal-up'>last updated December 1, 2026</p>
         </section>
 
         {/* Experience Section */}
@@ -119,8 +119,8 @@ function App() {
             </h4>
             <ul className='font-sans text-2xl text-deep-blue list-disc list-outside pl-8 space-y-[12px]'>
                 <li>An experimental Rust rewrite of <span className='font-semibold'>Chromium's 2D graphics engine (Skia)</span>.</li>
-                <li>Orchestrated <span className='font-semibold'>52 Gemini 4 Neon agents</span> in Antigravity using dependency graphs and chunking tasks into independent modules to prevent conflicts.</li>
-                <li><span className='font-semibold'>Compiles ~14% faster</span> than original C++ and is 36% complete.</li>
+                <li>Orchestrated <span className='font-semibold'>65 Gemini 4 Neon agents</span> in Antigravity using dependency graphs and chunking tasks into independent modules to prevent conflicts.</li>
+                <li><span className='font-semibold'>Compiles 35% faster</span> than original C++ and is 56.8% complete.</li>
             </ul>
             {/* Shown only on mobile */}
             <a href="https://github.com/colinlevine/skia-rust" className='sm:hidden px-4 py-2 font-serif text-xl rounded-lg bg-bright-blue text-white self-start'>Learn More</a>
