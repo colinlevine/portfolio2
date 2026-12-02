@@ -68,7 +68,7 @@ export default function Arrow() {
 
   return (
     <div 
-      className={`fixed bottom-0 right-0 max-sm:-bottom-5 max-sm:-right-5 p-[16px] scale-50 animate-bounce-slow transition-all duration-700 cursor-pointer hover:scale-[0.55] ${hasLoaded ? 'translate-x-0 opacity-100' : '-translate-x-10 opacity-0'
+      className={`fixed z-50 bottom-0 right-0 max-sm:-bottom-5 max-sm:-right-5 p-[16px] scale-50 animate-bounce-slow transition-all duration-700 cursor-pointer hover:scale-[0.55] ${hasLoaded ? 'translate-x-0 opacity-100' : '-translate-x-10 opacity-0'
       } ${isAtBottom ? 'rotate-180' : 'rotate-0'}`}
       onClick={handleArrowClick}
     >
