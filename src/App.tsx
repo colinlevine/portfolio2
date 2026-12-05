@@ -127,9 +127,12 @@ function App() {
 
         </section>
 
-        {/* Footer: the padding lines the text up with the middle of the scroll arrow when you reach the bottom */}
-        <footer className='sm:mt-[96px] pb-[41px] sm:pb-[56px] overflow-clip'>
-          <p className='font-sans text-2xl text-deep-blue reveal reveal-up'>last updated December 1, 2026</p>
+        {/* Footer: the padding lines the middle of the two-line text block up with the middle of the scroll arrow when you reach the bottom */}
+        <footer className='sm:mt-[96px] pb-[29px] sm:pb-[44px] overflow-clip'>
+          <div className='reveal reveal-up'>
+            <p className='font-sans text-2xl text-deep-blue'>last updated December 1, 2026</p>
+            <p className='font-sans text-sm font-light text-deep-blue/60 mt-1'>This site uses Google analytics.</p>
+          </div>
         </footer>
       </main>
     </>
