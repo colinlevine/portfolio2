@@ -92,9 +92,9 @@ function App() {
             subheadings={['Fall 2026', 'Rust']}
             link="https://github.com/colinlevine/skia-rust"
           >
-            <li>An experimental Rust rewrite of <span className='font-semibold'>Chromium's 2D graphics engine (Skia)</span>.</li>
-            <li>Orchestrated <span className='font-semibold'>65 Gemini 4 Neon agents</span> in Antigravity using dependency graphs and chunking tasks into independent modules to prevent conflicts.</li>
-            <li><span className='font-semibold'>Compiles 35% faster</span> than original C++ and is 56.8% complete.</li>
+            <li>An experimental Rust rewrite of <span className='font-semibold'>Chromium's 2D graphics engine (Skia)</span>, with 100% bit-exact parity against Skia's test suite.</li>
+            <li>Orchestrated <span className='font-semibold'>72 Gemini 4 Neon agents</span> in Antigravity using dependency graphs and chunking tasks into independent modules to prevent conflicts.</li>
+            <li><span className='font-semibold'>Compiles 41% faster</span> than the original C++ and is 71.2% complete.</li>
           </Card>
 
           <Card
