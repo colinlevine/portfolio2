@@ -69,10 +69,11 @@ h1, h2, h3, h4, li, p {
 
 .reveal {
   opacity: 0;
-  transition: all 700ms;
+  transition: opacity 700ms, transform 700ms;
 }
 
-.reveal.active {
+.reveal.active,
+.reveal[data-revealed="true"] {
   opacity: 1;
   transform: translate(0, 0);
 }

@@ -1,9 +1,66 @@
+import { useState } from 'react';
 import useReveal from './hooks/useReveal';
 import Arrow from './components/arrow';
 import Card from './components/card';
 import Name from './components/name';
 
+function SectionHeader({
+  title,
+  condensed,
+  skipReveal = false,
+  onToggle,
+}: {
+  title: string;
+  condensed: boolean;
+  skipReveal?: boolean;
+  onToggle: () => void;
+}) {
+  return (
+    <div className={`transition-[margin] duration-500 ease-in-out ${condensed ? 'mb-0' : '-mb-[32px]'}`}>
+      <div className={`flex items-center justify-between gap-4 ${skipReveal ? '' : 'reveal reveal-left'}`}>
+        <h2 className='font-sans text-[64px] text-bright-blue font-semibold'>{title}</h2>
+        <button
+          type='button'
+          onClick={onToggle}
+          aria-expanded={!condensed}
+          aria-label={condensed ? `Expand ${title}` : `Condense ${title}`}
+          title={condensed ? `Expand ${title}` : `Condense ${title}`}
+          className='flex items-center justify-center translate-y-[5px] sm:translate-y-[7px] text-bright-blue cursor-pointer p-2 rounded-lg hover:bg-bright-blue/10 transition-colors duration-200 flex-shrink-0'
+        >
+          <svg
+            xmlns='http://www.w3.org/2000/svg'
+            viewBox='0 0 24 24'
+            fill='none'
+            stroke='currentColor'
+            strokeWidth='2.5'
+            strokeLinecap='round'
+            strokeLinejoin='round'
+            className={`w-9 h-9 sm:w-11 sm:h-11 transition-transform duration-300 ${condensed ? 'rotate-180' : 'rotate-0'}`}
+          >
+            <polyline points='18 15 12 9 6 15' />
+          </svg>
+        </button>
+      </div>
+    </div>
+  );
+}
+
 function App() {
+  const [experienceCondensed, setExperienceCondensed] = useState(false);
+  const [projectsCondensed, setProjectsCondensed] = useState(false);
+  const [experienceRevealSkipped, setExperienceRevealSkipped] = useState(false);
+  const [projectsRevealSkipped, setProjectsRevealSkipped] = useState(false);
+
+  const toggleExperience = () => {
+    setExperienceRevealSkipped(true);
+    setProjectsRevealSkipped(true);
+    setExperienceCondensed((prev) => !prev);
+  };
+
+  const toggleProjects = () => {
+    setProjectsRevealSkipped(true);
+    setProjectsCondensed((prev) => !prev);
+  };
 
   useReveal();
 
@@ -29,7 +86,7 @@ function App() {
             </a>
 
             {/* Email */}
-            <a href="mailto:colinlevine7@gmail.com" className='hover:scale-[1.1] transition-all duration-200'>
+            <a href="mailto:hi@colin.tools" className='hover:scale-[1.1] transition-all duration-200'>
               <img src="/mail.svg" alt="Email" />
             </a>
           </div>
@@ -37,13 +94,20 @@ function App() {
         </section>
 
         {/* Experience Section */}
-        <section id="experience" className='flex flex-col gap-[64px]'>
-          <h2 className='font-sans text-[64px] text-bright-blue font-semibold reveal reveal-left -mb-[32px]'>work experience</h2>
+        <section id="experience" className={`flex flex-col transition-[gap] duration-500 ease-in-out ${experienceCondensed ? 'gap-[16px]' : 'gap-[64px]'}`}>
+          <SectionHeader
+            title="work experience"
+            condensed={experienceCondensed}
+            skipReveal={experienceRevealSkipped}
+            onToggle={toggleExperience}
+          />
 
           <Card
             title="Afterword - Founder"
             subheadings={['Spring 2026 – Summer 2026 | Dallas, TX', 'TypeScript, React Native, Open-source Embedding Models, Stripe, Azure, Supabase, Fastify']}
             link="https://afterword.app"
+            condensed={experienceCondensed}
+            skipReveal={experienceRevealSkipped}
           >
             <li>Reached <span className='font-semibold'>100+ users in less than 2 months</span> and <span className='font-semibold'>paid out $100 to creators</span> on the platform.</li>
             <li>Launched a social media app for creative writing (poems, essays, book excerpts, etc.) in June 2026 with a platform-wide subscription (instead of per publication) and a customizable full-screen vertical feed.</li>
@@ -55,6 +119,8 @@ function App() {
           <Card
             title="Microsoft AI - Software Engineer Intern"
             subheadings={['Edge Fundamentals Performance | Summer 2025 | Redmond, WA']}
+            condensed={experienceCondensed}
+            skipReveal={experienceRevealSkipped}
           >
             <li>Enhanced the AI tool used to <span className='font-semibold'>triage every browser performance bug</span>, using vector databases and <span className='font-semibold'>GPT-4o</span> to determine which Git commits were most likely to have introduced a regression.</li>
             <li>Expanded the tool (originally designed for Edge) into a <span className='font-semibold'>flexible, multi-purpose commit analysis system</span> that can be used across any internal repo.</li>
@@ -65,6 +131,8 @@ function App() {
           <Card
             title={<>Microsoft AI - Explore Intern <span className='font-normal'>(SWE & PM)</span></>}
             subheadings={['Edge Consumer Engagement Verticals | Summer 2024 | Redmond, WA']}
+            condensed={experienceCondensed}
+            skipReveal={experienceRevealSkipped}
           >
             <li>Optimized the delivery mechanism of a crucial asset used by both the <span className='font-semibold'>Edge sidebar and Windows Copilot</span>, impacting <span className='font-semibold'>hundreds of millions of users</span> globally.</li>
             <li>Achieved an <span className='font-semibold'>83% reduction in CDN asset delivery costs</span> for the entire browser and <span className='font-semibold'>improved browser launch times by 3-4 seconds on P90 and P95 devices</span>.</li>
@@ -76,6 +144,8 @@ function App() {
             title={<>Flashback - Founder <span className='font-normal'>(part-time)</span></>}
             subheadings={['Spring 2024 – Summer 2025 | Texas & Washington', 'Next.js, Azure, Vercel, Supabase (PostgreSQL), Anthropic, Stripe, Notion']}
             link="https://flashbackstudy.com"
+            condensed={experienceCondensed}
+            skipReveal={experienceRevealSkipped}
           >
             <li>Bootstrapped consumer education app to <span className='font-semibold'>3,000+ users</span> who generated <span className='font-semibold'>30,000+ flashcards</span>.</li>
             <li>Flashback is an <span className='font-semibold'>AI study partner that turns any course material into memory-boosting study sessions</span>, converting Notion pages, text inputs, PDFs, and YouTube videos into flashcards, multiple-choice quizzes, and AI-evaluated free response questions.</li>
@@ -84,13 +154,20 @@ function App() {
         </section>
 
         {/* Projects Section */}
-        <section id="projects" className='flex flex-col gap-[64px] mt-[64px]'>
-          <h2 className='font-sans text-[64px] text-bright-blue font-semibold reveal reveal-left -mb-[32px]'>recent projects</h2>
+        <section id="projects" className={`flex flex-col mt-[64px] transition-[gap] duration-500 ease-in-out ${projectsCondensed ? 'gap-[16px]' : 'gap-[64px]'}`}>
+          <SectionHeader
+            title="recent projects"
+            condensed={projectsCondensed}
+            skipReveal={projectsRevealSkipped}
+            onToggle={toggleProjects}
+          />
 
           <Card
             title="skia-rust"
             subheadings={['Fall 2026', 'Rust']}
             link="https://github.com/colinlevine/skia-rust"
+            condensed={projectsCondensed}
+            skipReveal={projectsRevealSkipped}
           >
             <li>An experimental Rust rewrite of <span className='font-semibold'>Chromium's 2D graphics engine (Skia)</span>, with 100% bit-exact parity against Skia's test suite.</li>
             <li>Orchestrated <span className='font-semibold'>72 Gemini 4 Neon agents</span> in Antigravity using dependency graphs and chunking tasks into independent modules to prevent conflicts.</li>
@@ -98,8 +175,27 @@ function App() {
           </Card>
 
           <Card
-            title="RL Drones"
+            title="rl-drones"
             subheadings={['Spring 2026', 'Python, PyTorch']}
+            link="https://github.com/colinlevine/rl-drones"
+            condensed={projectsCondensed}
+            skipReveal={projectsRevealSkipped}
+            media={
+              <div className='grid grid-cols-1 md:grid-cols-2 gap-4'>
+                <img
+                  src="/circle.gif"
+                  alt="Autonomous RL drone racing through the Circle Track in 3D simulation and chase-cam FPV"
+                  loading="lazy"
+                  className='w-full h-auto rounded-lg border border-deep-blue/15'
+                />
+                <img
+                  src="/split_s.gif"
+                  alt="Autonomous RL drone racing through the Split-S Track in 3D simulation and chase-cam FPV"
+                  loading="lazy"
+                  className='w-full h-auto rounded-lg border border-deep-blue/15'
+                />
+              </div>
+            }
           >
             <li>Constructed a <span className='font-semibold'>GPU-batched quadrotor physics simulator</span> for RL training of autonomous racing drones.</li>
             <li>Trained a <span className='font-semibold'>ConvNeXt + EPro-PnP</span> perception model that estimates gate pose and velocity from camera.</li>
@@ -110,27 +206,19 @@ function App() {
             title="Savira - AI Security"
             subheadings={['Fall 2025', 'Custom models, Python, Hugging Face, PyTorch']}
             link="https://substack.com/home/post/p-171507545"
+            condensed={projectsCondensed}
+            skipReveal={projectsRevealSkipped}
           >
             <li>Utilized traditional deep learning principles around image classification to create text classification models capable of detecting prompt injection attacks with 90%+ accuracy on leading benchmarks.</li>
             <li>Used Qwen3-4B base model as the backbone and attached a classification head, training with <span className='font-semibold'>Low-Rank Adaptation (LoRA)</span> on an <span className='font-semibold'>NVIDIA A100 GPU</span>.</li>
-          </Card>
-
-          <Card
-            title="Open Game Agent - Microsoft Global Intern Hackathon"
-            subheadings={['Summer 2025', 'OpenAI, Python, Model Context Protocol']}
-            link="https://github.com/colinlevine/open-game-agent"
-          >
-            <li>Developed an <span className='font-semibold'>open-source framework</span> to help developers build <span className='font-semibold'>memory-driven AI agents</span> with Model Context Protocol (MCP).</li>
-            <li>Enables agents to perceive on-screen states and perform click and keyboard interactions across games and other applications.</li>
-            <li>Uses Retrieval-Augmented Generation (RAG) via <span className='font-semibold'>Azure AI Search</span> to store game states, decisions, and outcomes as embeddings, allowing agents to improve decision-making across sessions.</li>
           </Card>
 
         </section>
 
         {/* Footer: the padding lines the middle of the two-line text block up with the middle of the scroll arrow when you reach the bottom */}
         <footer className='sm:mt-[96px] pb-[29px] sm:pb-[44px] overflow-clip'>
-          <div className='reveal reveal-up'>
-            <p className='font-sans text-2xl text-deep-blue'>last updated December 5, 2026</p>
+          <div className={projectsRevealSkipped ? '' : 'reveal reveal-up'}>
+            <p className='font-sans text-2xl text-deep-blue'>last updated December 16, 2026</p>
             <p className='font-sans text-sm font-light text-deep-blue/60 mt-1'>This site uses Google analytics.</p>
           </div>
         </footer>
