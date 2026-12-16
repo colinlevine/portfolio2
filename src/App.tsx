@@ -205,7 +205,7 @@ function App() {
           <Card
             title="Savira - AI Security"
             subheadings={['Fall 2025', 'Custom models, Python, Hugging Face, PyTorch']}
-            link="https://substack.com/home/post/p-171507545"
+            link="https://github.com/colinlevine/savira-ml"
             condensed={projectsCondensed}
             skipReveal={projectsRevealSkipped}
           >
