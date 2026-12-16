@@ -166,6 +166,7 @@ function App() {
             title="skia-rust"
             subheadings={['Fall 2026', 'Rust']}
             link="https://github.com/colinlevine/skia-rust"
+            linkText="GitHub"
             condensed={projectsCondensed}
             skipReveal={projectsRevealSkipped}
           >
@@ -178,6 +179,7 @@ function App() {
             title="rl-drones"
             subheadings={['Spring 2026', 'Python, PyTorch']}
             link="https://github.com/colinlevine/rl-drones"
+            linkText="GitHub"
             condensed={projectsCondensed}
             skipReveal={projectsRevealSkipped}
             media={
@@ -206,6 +208,7 @@ function App() {
             title="Savira - AI Security"
             subheadings={['Fall 2025', 'Custom models, Python, Hugging Face, PyTorch']}
             link="https://github.com/colinlevine/savira-ml"
+            linkText="GitHub"
             condensed={projectsCondensed}
             skipReveal={projectsRevealSkipped}
           >
