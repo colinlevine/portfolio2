@@ -25,7 +25,7 @@ function SectionHeader({
           aria-expanded={!condensed}
           aria-label={condensed ? `Expand ${title}` : `Condense ${title}`}
           title={condensed ? `Expand ${title}` : `Condense ${title}`}
-          className='flex items-center justify-center translate-y-[5px] sm:translate-y-[7px] text-bright-blue cursor-pointer p-2 rounded-lg hover:bg-bright-blue/10 transition-colors duration-200 flex-shrink-0'
+          className='hidden sm:flex items-center justify-center translate-y-[7px] text-bright-blue cursor-pointer p-2 rounded-lg hover:bg-bright-blue/10 transition-colors duration-200 flex-shrink-0'
         >
           <svg
             xmlns='http://www.w3.org/2000/svg'
@@ -35,7 +35,7 @@ function SectionHeader({
             strokeWidth='2.5'
             strokeLinecap='round'
             strokeLinejoin='round'
-            className={`w-9 h-9 sm:w-11 sm:h-11 transition-transform duration-300 ${condensed ? 'rotate-180' : 'rotate-0'}`}
+            className={`w-11 h-11 transition-transform duration-300 ${condensed ? 'rotate-180' : 'rotate-0'}`}
           >
             <polyline points='18 15 12 9 6 15' />
           </svg>
