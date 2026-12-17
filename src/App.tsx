@@ -104,7 +104,7 @@ function App() {
 
           <Card
             title="Afterword - Founder"
-            subheadings={['Spring 2026 – Summer 2026 | Dallas, TX', 'TypeScript, React Native, Open-source Embedding Models, Stripe, Azure, Supabase, Fastify']}
+            subheadings={['Jan 2026 – Aug 2026 | Dallas, TX', 'TypeScript, React Native, Open-source Embedding Models, Stripe, Azure, Supabase, Fastify']}
             link="https://afterword.app"
             condensed={experienceCondensed}
             skipReveal={experienceRevealSkipped}
@@ -118,7 +118,7 @@ function App() {
 
           <Card
             title="Microsoft AI - Software Engineer Intern"
-            subheadings={['Edge Fundamentals Performance | Summer 2025 | Redmond, WA']}
+            subheadings={['Edge Fundamentals Performance | May 2025 – Aug 2025 | Redmond, WA']}
             condensed={experienceCondensed}
             skipReveal={experienceRevealSkipped}
           >
@@ -130,7 +130,7 @@ function App() {
 
           <Card
             title={<>Microsoft AI - Explore Intern <span className='font-normal'>(SWE & PM)</span></>}
-            subheadings={['Edge Consumer Engagement Verticals | Summer 2024 | Redmond, WA']}
+            subheadings={['Edge Consumer Engagement Verticals | May 2024 – Aug 2024 | Redmond, WA']}
             condensed={experienceCondensed}
             skipReveal={experienceRevealSkipped}
           >
@@ -142,7 +142,7 @@ function App() {
 
           <Card
             title={<>Flashback - Founder <span className='font-normal'>(part-time)</span></>}
-            subheadings={['Spring 2024 – Summer 2025 | Texas & Washington', 'Next.js, Azure, Vercel, Supabase (PostgreSQL), Anthropic, Stripe, Notion']}
+            subheadings={['Apr 2024 – Jul 2025 | Texas & Washington', 'Next.js, Azure, Vercel, Supabase (PostgreSQL), Anthropic, Stripe, Notion']}
             link="https://flashbackstudy.com"
             condensed={experienceCondensed}
             skipReveal={experienceRevealSkipped}
@@ -164,7 +164,7 @@ function App() {
 
           <Card
             title="skia-rust"
-            subheadings={['Fall 2026', 'Rust']}
+            subheadings={['Nov 2026 – Present', 'Rust']}
             link="https://github.com/colinlevine/skia-rust"
             linkText="GitHub"
             condensed={projectsCondensed}
@@ -177,7 +177,7 @@ function App() {
 
           <Card
             title="rl-drones"
-            subheadings={['Spring 2026', 'Python, PyTorch']}
+            subheadings={['Jan 2026', 'Python, PyTorch']}
             link="https://github.com/colinlevine/rl-drones"
             linkText="GitHub"
             condensed={projectsCondensed}
@@ -206,7 +206,7 @@ function App() {
 
           <Card
             title="Savira - AI Security"
-            subheadings={['Fall 2025', 'Custom models, Python, Hugging Face, PyTorch']}
+            subheadings={['Sep 2025 – Jan 2026', 'Custom models, Python, Hugging Face, PyTorch']}
             link="https://github.com/colinlevine/savira-ml"
             linkText="GitHub"
             condensed={projectsCondensed}
@@ -221,7 +221,7 @@ function App() {
         {/* Footer: the padding lines the middle of the two-line text block up with the middle of the scroll arrow when you reach the bottom */}
         <footer className='sm:mt-[96px] pb-[29px] sm:pb-[44px] overflow-clip'>
           <div className={projectsRevealSkipped ? '' : 'reveal reveal-up'}>
-            <p className='font-sans text-2xl text-deep-blue'>last updated December 16, 2026</p>
+            <p className='font-sans text-2xl text-deep-blue'>last updated December 17, 2026</p>
             <p className='font-sans text-sm font-light text-deep-blue/60 mt-1'>This site uses Google analytics.</p>
           </div>
         </footer>
