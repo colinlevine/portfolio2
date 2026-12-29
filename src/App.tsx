@@ -104,7 +104,7 @@ function App() {
 
           <Card
             title="Afterword - Founder"
-            subheadings={['Jan 2026 – Aug 2026 | Dallas, TX', 'TypeScript, React Native, Open-source Embedding Models, Stripe, Azure, Supabase, Fastify']}
+            subheadings={['Jan 2026 – Aug 2026 | Dallas, TX', 'TypeScript, React Native (Expo), Open-source Embedding Models, Stripe, Azure, Supabase']}
             link="https://afterword.app"
             condensed={experienceCondensed}
             skipReveal={experienceRevealSkipped}
@@ -164,7 +164,7 @@ function App() {
 
           <Card
             title="skia-rust"
-            subheadings={['Nov 2026 – Dec 2026', 'Rust']}
+            subheadings={['Nov 2026 – Dec 2026', 'Rust, Gemini 4 Neon agents']}
             link="https://github.com/colinlevine/skia-rust"
             linkText="GitHub"
             condensed={projectsCondensed}
@@ -206,7 +206,7 @@ function App() {
 
           <Card
             title="Savira - AI Security"
-            subheadings={['Sep 2025 – Jan 2026', 'Custom models, Python, Hugging Face, PyTorch']}
+            subheadings={['Sep 2025 – Jan 2026', 'Open-source LLMs, custom classifier, Python, Hugging Face, PyTorch']}
             link="https://github.com/colinlevine/savira-ml"
             linkText="GitHub"
             condensed={projectsCondensed}
