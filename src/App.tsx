@@ -216,6 +216,29 @@ function App() {
             <li>Used Qwen3-4B base model as the backbone and attached a classification head, training with <span className='font-semibold'>Low-Rank Adaptation (LoRA)</span> on an <span className='font-semibold'>NVIDIA A100 GPU</span>.</li>
           </Card>
 
+          <div className={`transition-[margin] duration-500 ease-in-out ${projectsCondensed ? 'mt-0' : '-mt-[40px]'}`}>
+            <div className={`flex justify-start ${projectsRevealSkipped ? '' : 'reveal reveal-left'}`}>
+              <a
+                href="https://github.com/colinlevine"
+                className='inline-flex items-center gap-2.5 font-sans text-xl sm:text-2xl text-deep-blue/45 hover:text-bright-blue transition-colors duration-200'
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 93 112"
+                  fill="none"
+                  aria-hidden="true"
+                  className='h-4 sm:h-5 w-auto translate-y-[0.1em]'
+                >
+                  <path
+                    d="M33.2132 13.2544L33.2132 61.262L22.6775 50.7512C17.4893 45.5754 9.066 45.5754 3.89112 50.7512C-1.29704 55.9271 -1.29704 64.3172 3.89112 69.493L46.4992 112L89.1072 69.493C91.7046 66.9084 93 63.5153 93 60.1221C93 56.729 91.7046 53.3425 89.1072 50.7512C83.9191 45.5754 75.4958 45.5754 70.3209 50.7512L59.7851 61.262L59.7851 13.2544C59.7851 5.93798 53.833 0 46.4992 0C39.1587 0 33.2132 5.93798 33.2132 13.2544Z"
+                    fill="currentColor"
+                  />
+                </svg>
+                <span>more projects</span>
+              </a>
+            </div>
+          </div>
+
         </section>
 
         {/* Footer: the padding lines the middle of the two-line text block up with the middle of the scroll arrow when you reach the bottom */}
