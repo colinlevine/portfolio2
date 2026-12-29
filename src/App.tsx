@@ -134,7 +134,7 @@ function App() {
             condensed={experienceCondensed}
             skipReveal={experienceRevealSkipped}
           >
-            <li>Optimized the delivery mechanism of a crucial asset used by both the <span className='font-semibold'>Edge sidebar and Windows Copilot</span>, impacting <span className='font-semibold'>hundreds of millions of users</span> globally.</li>
+            <li>Optimized the delivery mechanism of a crucial asset used by both the <span className='font-semibold'>Edge sidebar and Windows Copilot</span>, impacting <span className='font-semibold'>250M+ users</span> globally.</li>
             <li>Achieved an <span className='font-semibold'>83% reduction in CDN asset delivery costs</span> for the entire browser and <span className='font-semibold'>improved browser launch times by 3-4 seconds on P90 and P95 devices</span>.</li>
             <li>Involved in every phase of the project, from product specs to engineering implementation, utilizing <span className='font-semibold'>C++ and Python</span>.</li>
             <li>Was an early contributor to an unreleased browser feature, focusing on <span className='font-semibold'>TypeScript</span> for UI and C++, collaborating with designers, PMs, and SWEs to deliver on the product.</li>
@@ -149,7 +149,7 @@ function App() {
           >
             <li>Bootstrapped consumer education app to <span className='font-semibold'>3,000+ users</span> who generated <span className='font-semibold'>30,000+ flashcards</span>.</li>
             <li>Flashback is an <span className='font-semibold'>AI study partner that turns any course material into memory-boosting study sessions</span>, converting Notion pages, text inputs, PDFs, and YouTube videos into flashcards, multiple-choice quizzes, and AI-evaluated free response questions.</li>
-            <li>Launched in January 2025 and is still used internationally by college students, medical doctors, and homeschool parents.</li>
+            <li>Launched in January 2025 and was used internationally by college students, medical doctors, and homeschool parents.</li>
           </Card>
         </section>
 
@@ -164,15 +164,15 @@ function App() {
 
           <Card
             title="skia-rust"
-            subheadings={['Nov 2026 – Present', 'Rust']}
+            subheadings={['Nov 2026 – Dec 2026', 'Rust']}
             link="https://github.com/colinlevine/skia-rust"
             linkText="GitHub"
             condensed={projectsCondensed}
             skipReveal={projectsRevealSkipped}
           >
-            <li>An experimental Rust rewrite of <span className='font-semibold'>Chromium's 2D graphics engine (Skia)</span>, with 100% bit-exact parity against Skia's test suite.</li>
-            <li>Orchestrated <span className='font-semibold'>72 Gemini 4 Neon agents</span> in Antigravity using dependency graphs and chunking tasks into independent modules to prevent conflicts.</li>
-            <li><span className='font-semibold'>Compiles 41% faster</span> than the original C++ and is 71.2% complete.</li>
+            <li><span className='font-semibold'>Orchestrated 150+ Gemini 4 Neon agents</span> in Antigravity to port Skia, the <span className='font-semibold'>515k-line 2D graphics library</span> behind Chromium and the Android UI, from <span className='font-semibold'>C++ to Rust</span>, using dependency graphs for disjoint file access among agents.</li>
+            <li>Outputs are 100% bit-exact to C++ across 20,283 rendering tasks.</li>
+            <li>It compiles <span className='font-semibold'>2.36x faster</span> and cuts render time by up to 30%.</li>
           </Card>
 
           <Card
@@ -221,7 +221,7 @@ function App() {
         {/* Footer: the padding lines the middle of the two-line text block up with the middle of the scroll arrow when you reach the bottom */}
         <footer className='sm:mt-[96px] pb-[29px] sm:pb-[44px] overflow-clip'>
           <div className={projectsRevealSkipped ? '' : 'reveal reveal-up'}>
-            <p className='font-sans text-2xl text-deep-blue'>last updated December 17, 2026</p>
+            <p className='font-sans text-2xl text-deep-blue'>last updated December 28, 2026</p>
             <p className='font-sans text-sm font-light text-deep-blue/60 mt-1'>This site uses Google analytics.</p>
           </div>
         </footer>
